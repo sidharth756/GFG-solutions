@@ -4,8 +4,6 @@ class Solution {
             return 0;
         if(arr[n] != -1)
             return arr[n];
-        // if(n == 1)
-        //     return height[1]-height[0];
         
         int left = helper(n-1,arr,height) + Math.abs(height[n] - height[n-1]);
         int right = Integer.MAX_VALUE;
