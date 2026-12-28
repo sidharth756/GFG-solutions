@@ -14,7 +14,7 @@
 |-----------|-------|
 | Difficulty    | Medium  |
 | Accuracy      | 49.55%    |
-| Submissions   | 243K+ |
+| Submissions   | 245K+ |
 | Points        | 4      |
 | Average Time  | 15m |
 | Language      | Java    |
@@ -66,5 +66,5 @@ Given an integer array height[] where height[i] represents the height of the i-t
 ---
 
 <div align="center">
-<sub>Auto-pushed by <a href="https://github.com/sidharth756/GFG-Hub"><strong>GFGHub</strong></a> &nbsp;·&nbsp; Made by <a href="https://github.com/sidharth756">sidharth756</a> &nbsp;|&nbsp; Sat, 05 Dec 2026 06:53:27 GMT</sub>
+<sub>Auto-pushed by <a href="https://github.com/sidharth756/GFG-Hub"><strong>GFGHub</strong></a> &nbsp;·&nbsp; Made by <a href="https://github.com/sidharth756">sidharth756</a> &nbsp;|&nbsp; Mon, 28 Dec 2026 15:27:05 GMT</sub>
 </div>
